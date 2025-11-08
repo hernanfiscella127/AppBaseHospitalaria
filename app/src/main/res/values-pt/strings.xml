@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ubicación: app/src/main/res/values-pt/strings.xml -->
+<resources>
+    <!-- App Name -->
+    <string name="app_name">BaseMovil</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Entrar</string>
+    <string name="email_label">E-mail</string>
+    <string name="password_label">Senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="register_button">Registrar</string>
+    <string name="register_title">Registro de Cardiologista</string>
+    <string name="full_name_label">Nome Completo</string>
+    <string name="license_number_label">Registro Profissional</string>
+    <string name="cancel_button">Cancelar</string>
+    <string name="register_action">Registrar</string>
+
+    <!-- Home Screen -->
+    <string name="my_patients_title">Meus Pacientes</string>
+    <string name="search_placeholder">Buscar por iniciais, nome ou prontuário…</string>
+    <string name="add_patient">Adicionar Paciente</string>
+    <string name="no_patients">Não há pacientes. Pressione + para adicionar um.</string>
+    <string name="no_results">Nenhum paciente encontrado</string>
+    <string name="no_results_filters">Nenhum paciente encontrado com os filtros aplicados</string>
+    <string name="patient_count_singular">%d paciente</string>
+    <string name="patient_count_plural">%d pacientes</string>
+    <string name="functional_class">Classe Funcional %s</string>
+    <string name="last_visit">Última consulta: %s</string>
+    <string name="settings">Configurações</string>
+    <string name="logout">Sair</string>
+    <string name="notifications">Notificações</string>
+
+    <!-- Filters -->
+    <string name="filters_title">Filtros</string>
+    <string name="clear_filters">Limpar filtros</string>
+    <string name="functional_classification">Classificação Funcional</string>
+    <string name="risk_status">Estado de Risco</string>
+    <string name="class_label">Classe %s</string>
+    <string name="risk_low">Baixo</string>
+    <string name="risk_medium">Médio</string>
+    <string name="risk_high">Alto</string>
+    <string name="risk_label_low">Baixo risco</string>
+    <string name="risk_label_medium">Risco médio</string>
+    <string name="risk_label_high">Alto risco</string>
+    <string name="risk_capitalized_low">Risco Baixo</string>
+    <string name="risk_capitalized_medium">Risco Médio</string>
+    <string name="risk_capitalized_high">Risco Alto</string>
+
+    <!-- New Patient Dialog -->
+    <string name="new_patient_title">Novo Paciente</string>
+    <string name="initials_label">Iniciais (ex: JP)</string>
+    <string name="full_name_optional">Nome Completo (opcional)</string>
+    <string name="medical_record_number">Nº do Prontuário Médico</string>
+    <string name="functional_classification_who">Classificação Funcional (WHO)</string>
+    <string name="save_button">Salvar</string>
+
+    <!-- New Consultation Dialog -->
+    <string name="new_consultation_title">Nova Consulta para %s</string>
+    <string name="clinical_note_label">Nota Clínica</string>
+    <string name="pam_label">PAM (mmHg)</string>
+    <string name="six_mwt_label_meters">Teste de 6 Minutos (metros)</string>
+    <string name="six_mwt_label_feet">Teste de 6 Minutos (pés)</string>
+    <string name="functional_classification_label">Classificação Funcional</string>
+    <string name="no_photo">Sem foto</string>
+    <string name="take_photo">Tirar Foto</string>
+
+    <!-- Patient Detail Screen -->
+    <string name="patient_detail_title">Detalhes do Paciente</string>
+    <string name="back">Voltar</string>
+    <string name="export_pdf">Exportar PDF</string>
+    <string name="archive_patient">Arquivar Paciente</string>
+    <string name="edit_patient">Editar Paciente</string>
+    <string name="medical_record">Prontuário: %s</string>
+    <string name="consultations_count">Consultas</string>
+    <string name="risk">Risco</string>
+    <string name="consultation_history">Histórico de Consultas</string>
+    <string name="consultation_count">%d consultas</string>
+    <string name="no_consultations">Não há consultas registradas.</string>
+    <string name="evolution_chart_title">Evolução Teste de 6 Minutos</string>
+    <string name="six_mwt_unit_meters">TC6M (metros)</string>
+    <string name="six_mwt_unit_feet">TC6M (pés)</string>
+
+    <!-- Consultation Card -->
+    <string name="edit_consultation">Editar consulta</string>
+    <string name="delete">Eliminar</string>
+    <string name="clinical_note">Nota Clínica</string>
+    <string name="location">Localização</string>
+    <string name="view_coordinates">Ver coordenadas</string>
+    <string name="view_map">Ver mapa</string>
+    <string name="open_map">Abrir</string>
+    <string name="pam_value">%d mmHg</string>
+    <string name="six_mwt_value_meters">%d m</string>
+    <string name="six_mwt_value_feet">%d ft</string>
+    <string name="location_coords">Lat: %.4f\nLon: %.4f</string>
+
+    <!-- Dialogs -->
+    <string name="archive_dialog_title">Arquivar Paciente</string>
+    <string name="archive_dialog_message">Tem certeza de que deseja arquivar este paciente?\n\nO paciente será ocultado da lista principal, mas não será eliminado.</string>
+    <string name="archive_action">Arquivar</string>
+    <string name="delete_consultation_title">Eliminar Consulta</string>
+    <string name="delete_consultation_message">Tem certeza de que deseja eliminar esta consulta?</string>
+    <string name="date_label">Data: %s</string>
+    <string name="note_preview">Nota: %s...</string>
+    <string name="edit_patient_title">Editar Paciente</string>
+    <string name="edit_consultation_title">Editar Consulta</string>
+    <string name="initials">Iniciais</string>
+    <string name="medical_record_label">Número do Prontuário Médico</string>
+    <string name="character_count">%d/500 caracteres</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Configurações</string>
+    <string name="appearance">Aparência</string>
+    <string name="dark_theme">Tema Escuro</string>
+    <string name="dark_theme_enabled">Ativado</string>
+    <string name="dark_theme_disabled">Desativado</string>
+    <string name="language_region">Idioma e Região</string>
+    <string name="language">Idioma</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_english">English</string>
+    <string name="language_portuguese">Português</string>
+    <string name="distance_unit">Unidade de Distância</string>
+    <string name="unit_meters">Metros (m)</string>
+    <string name="unit_feet">Pés (ft)</string>
+    <string name="select_language">Selecionar Idioma</string>
+    <string name="select_distance_unit">Unidade de Distância</string>
+    <string name="notifications_settings">Notificações</string>
+    <string name="notifications_enabled">Notificações Ativadas</string>
+    <string name="notifications_subtitle">Receber lembretes e alertas</string>
+    <string name="about">Sobre</string>
+    <string name="version">Versão</string>
+    <string name="version_number">1.0.0</string>
+    <string name="licenses">Licenças</string>
+    <string name="open_source_licenses">Licenças de código aberto</string>
+    <string name="tools">Ferramentas</string>
+    <string name="test_notification">Testar Notificação</string>
+    <string name="send_test_notification">Enviar uma notificação de teste</string>
+    <string name="test_notification_title">🔔 Notificação de Teste</string>
+    <string name="test_notification_message">O sistema de notificações está funcionando corretamente</string>
+    <string name="notification_sent">Notificação enviada</string>
+
+    <!-- Notifications -->
+    <string name="patient_added_title">✅ Paciente Adicionado</string>
+    <string name="patient_added_message">Paciente %s registrado com sucesso</string>
+    <string name="consultation_registered_title">📋 Consulta Registrada</string>
+    <string name="consultation_registered_message">Nova consulta para %s</string>
+    <string name="risk_alert_title">⚠️ Alerta de Risco</string>
+    <string name="risk_alert_high">O paciente %s está em risco ALTO. Requer atenção.</string>
+    <string name="risk_alert_medium">O paciente %s está em risco MÉDIO. Revisar evolução.</string>
+    <string name="risk_alert_follow_up">O paciente %s requer acompanhamento.</string>
+
+    <!-- ✅ NUEVAS: Descargas de imágenes -->
+    <string name="image_downloaded_title">✅ Imagem Baixada</string>
+    <string name="image_downloaded_message">Imagem do paciente %s salva na Galeria</string>
+    <string name="image_downloaded_generic">Imagem salva na Galeria</string>
+    <string name="download_error_title">❌ Erro ao Baixar</string>
+    <string name="download_error_message">Não foi possível salvar a imagem: %s</string>
+    <string name="view_image">Ver Imagem</string>
+    <string name="download_image">Baixar imagem</string>
+    <string name="save_image">Salvar</string>
+    <string name="long_press_to_download">Mantenha pressionada a imagem para baixar</string>
+
+    <!-- ✅ NUEVAS: Etiquetas -->
+    <string name="tags_detected">🏷️ Etiquetas: %s</string>
+    <string name="tags_tip">💡 Dica: Use #etiqueta para categorizar (ex: #dispneia #tosse)</string>
+    <string name="filter_by_tag">Filtrar por Etiqueta</string>
+    <string name="all_consultations">Todas as consultas</string>
+    <string name="no_consultations_with_tag">Não há consultas com a etiqueta #%s</string>
+
+    <!-- Messages -->
+    <string name="loading">Carregando...</string>
+    <string name="error_loading_patients">Erro ao carregar pacientes: %s</string>
+    <string name="patient_updated">Paciente atualizado com sucesso</string>
+    <string name="consultation_updated">Consulta atualizada com sucesso</string>
+    <string name="consultation_deleted">Consulta eliminada com sucesso</string>
+    <string name="patient_archived">Paciente arquivado</string>
+    <string name="pdf_generated">PDF gerado com sucesso</string>
+    <string name="error_generating_pdf">Erro ao gerar PDF: %s</string>
+    <string name="error_sharing_pdf">Erro ao compartilhar: %s</string>
+    <string name="error">Erro: %s</string>
+    <string name="image_saved_gallery">Imagem salva na Galeria</string>
+    <string name="error_saving_image">Erro ao salvar imagem: %s</string>
+
+    <!-- Menu Options -->
+    <string name="view_details">Ver detalhes</string>
+    <string name="new_consultation">Nova consulta</string>
+    <string name="archive">Arquivar</string>
+    <string name="edit_note">Editar nota</string>
+    <string name="options">Opções</string>
+
+    <!-- Camera -->
+    <string name="camera_permission_required">Permissão de câmera necessária</string>
+    <string name="grant_camera_permission">Conceder Permissão de Câmera</string>
+    <string name="take_picture">Tirar Foto</string>
+    <string name="change_photo">Alterar Foto</string>
+    <string name="remove_photo">Remover Foto</string>
+    <string name="add_photo">Adicionar</string>
+    <string name="change">Alterar</string>
+    <string name="remove">Remover</string>
+
+    <!-- Photo Study -->
+    <string name="photo_study">Foto do Estudo</string>
+    <string name="photo_study_optional">Foto do Estudo (Opcional)</string>
+    <string name="view_full_image">Ver imagem completa</string>
+    <string name="close">Fechar</string>
+    <string name="zoom_in">Ampliar</string>
+    <string name="view">Ver</string>
+
+    <!-- Additional -->
+    <string name="confirm">Confirmar</string>
+    <string name="accept">Aceitar</string>
+    <string name="continue_action">Continuar</string>
+    <string name="finish">Finalizar</string>
+    <string name="next">Próximo</string>
+    <string name="previous">Anterior</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+</resources>

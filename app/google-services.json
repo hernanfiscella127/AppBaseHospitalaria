@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "803012648079",
+    "project_id": "basehoxpital-firebase",
+    "storage_bucket": "basehoxpital-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:803012648079:android:1f956144493ae3cbd124fa",
+        "android_client_info": {
+          "package_name": "com.hernan.fiscela.basehoxpital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBkZUAT-52qs23u4pMrs5AMK6407oh-tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:803012648079:android:4eb7e2adb3a33b1ed124fa",
+        "android_client_info": {
+          "package_name": "com.hernan.fiscela.basemovil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBkZUAT-52qs23u4pMrs5AMK6407oh-tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

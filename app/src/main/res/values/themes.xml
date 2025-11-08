@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Usa un tema base de Material Components -->
+    <style name="Theme.BaseMovil" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Puedes agregar personalizaciones aquí si es necesario,
+             aunque para Compose se suelen hacer en ui.theme/Theme.kt -->
+    </style>
+</resources>

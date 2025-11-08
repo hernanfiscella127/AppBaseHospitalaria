@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">BaseMovil</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Login</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="register_title">Cardiologist Registration</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="license_number_label">License Number</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="register_action">Register</string>
+
+    <!-- Home Screen -->
+    <string name="my_patients_title">My Patients</string>
+    <string name="search_placeholder">Search by initials, name or MRN…</string>
+    <string name="add_patient">Add Patient</string>
+    <string name="no_patients">No patients. Press + to add one.</string>
+    <string name="no_results">No patients found</string>
+    <string name="no_results_filters">No patients found with the applied filters</string>
+    <string name="patient_count_singular">%d patient</string>
+    <string name="patient_count_plural">%d patients</string>
+    <string name="functional_class">Functional Class %s</string>
+    <string name="last_visit">Last visit: %s</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+    <string name="notifications">Notifications</string>
+
+    <!-- Filters -->
+    <string name="filters_title">Filters</string>
+    <string name="clear_filters">Clear filters</string>
+    <string name="functional_classification">Functional Classification</string>
+    <string name="risk_status">Risk Status</string>
+    <string name="class_label">Class %s</string>
+    <string name="risk_low">Low</string>
+    <string name="risk_medium">Medium</string>
+    <string name="risk_high">High</string>
+    <string name="risk_label_low">Low risk</string>
+    <string name="risk_label_medium">Medium risk</string>
+    <string name="risk_label_high">High risk</string>
+    <string name="risk_capitalized_low">Low Risk</string>
+    <string name="risk_capitalized_medium">Medium Risk</string>
+    <string name="risk_capitalized_high">High Risk</string>
+
+    <!-- New Patient Dialog -->
+    <string name="new_patient_title">New Patient</string>
+    <string name="initials_label">Initials (e.g. JP)</string>
+    <string name="full_name_optional">Full Name (optional)</string>
+    <string name="medical_record_number">Medical Record Number</string>
+    <string name="functional_classification_who">Functional Classification (WHO)</string>
+    <string name="save_button">Save</string>
+
+    <!-- New Consultation Dialog -->
+    <string name="new_consultation_title">New Consultation for %s</string>
+    <string name="clinical_note_label">Clinical Note</string>
+    <string name="pam_label">MAP (mmHg)</string>
+    <string name="six_mwt_label_meters">6-Minute Walk Test (meters)</string>
+    <string name="six_mwt_label_feet">6-Minute Walk Test (feet)</string>
+    <string name="functional_classification_label">Functional Classification</string>
+    <string name="no_photo">No photo</string>
+    <string name="take_photo">Take Photo</string>
+
+    <!-- Patient Detail Screen -->
+    <string name="patient_detail_title">Patient Details</string>
+    <string name="back">Back</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="archive_patient">Archive Patient</string>
+    <string name="edit_patient">Edit Patient</string>
+    <string name="medical_record">MRN: %s</string>
+    <string name="consultations_count">Consultations</string>
+    <string name="risk">Risk</string>
+    <string name="consultation_history">Consultation History</string>
+    <string name="consultation_count">%d consultations</string>
+    <string name="no_consultations">No consultations recorded.</string>
+    <string name="evolution_chart_title">6-Minute Walk Test Evolution</string>
+    <string name="six_mwt_unit_meters">6MWT (meters)</string>
+    <string name="six_mwt_unit_feet">6MWT (feet)</string>
+
+    <!-- Consultation Card -->
+    <string name="edit_consultation">Edit consultation</string>
+    <string name="delete">Delete</string>
+    <string name="clinical_note">Clinical Note</string>
+    <string name="location">Location</string>
+    <string name="view_coordinates">View coordinates</string>
+    <string name="view_map">View map</string>
+    <string name="open_map">Open</string>
+    <string name="pam_value">%d mmHg</string>
+    <string name="six_mwt_value_meters">%d m</string>
+    <string name="six_mwt_value_feet">%d ft</string>
+    <string name="location_coords">Lat: %.4f\nLon: %.4f</string>
+
+    <!-- Dialogs -->
+    <string name="archive_dialog_title">Archive Patient</string>
+    <string name="archive_dialog_message">Are you sure you want to archive this patient?\n\nThe patient will be hidden from the main list but not deleted.</string>
+    <string name="archive_action">Archive</string>
+    <string name="delete_consultation_title">Delete Consultation</string>
+    <string name="delete_consultation_message">Are you sure you want to delete this consultation?</string>
+    <string name="date_label">Date: %s</string>
+    <string name="note_preview">Note: %s...</string>
+    <string name="edit_patient_title">Edit Patient</string>
+    <string name="edit_consultation_title">Edit Consultation</string>
+    <string name="initials">Initials</string>
+    <string name="medical_record_label">Medical Record Number</string>
+    <string name="character_count">%d/500 characters</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="dark_theme_enabled">Enabled</string>
+    <string name="dark_theme_disabled">Disabled</string>
+    <string name="language_region">Language &amp; Region</string>
+    <string name="language">Language</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_english">English</string>
+    <string name="distance_unit">Distance Unit</string>
+    <string name="unit_meters">Meters (m)</string>
+    <string name="unit_feet">Feet (ft)</string>
+    <string name="select_language">Select Language</string>
+    <string name="select_distance_unit">Distance Unit</string>
+    <string name="notifications_settings">Notifications</string>
+    <string name="notifications_enabled">Notifications Enabled</string>
+    <string name="notifications_subtitle">Receive reminders and alerts</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="version_number">1.0.0</string>
+    <string name="licenses">Licenses</string>
+    <string name="open_source_licenses">Open source licenses</string>
+    <string name="tools">Tools</string>
+    <string name="test_notification">Test Notification</string>
+    <string name="send_test_notification">Send a test notification</string>
+    <string name="test_notification_title">🔔 Test Notification</string>
+    <string name="test_notification_message">The notification system is working correctly</string>
+    <string name="notification_sent">Notification sent</string>
+
+    <!-- Notifications -->
+    <string name="patient_added_title">✅ Patient Added</string>
+    <string name="patient_added_message">Patient %s registered successfully</string>
+    <string name="consultation_registered_title">📋 Consultation Registered</string>
+    <string name="consultation_registered_message">New consultation for %s</string>
+    <string name="risk_alert_title">⚠️ Risk Alert</string>
+    <string name="risk_alert_high">Patient %s is at HIGH risk. Requires attention.</string>
+    <string name="risk_alert_medium">Patient %s is at MEDIUM risk. Review progress.</string>
+    <string name="risk_alert_follow_up">Patient %s requires follow-up.</string>
+
+    <!-- Messages -->
+    <string name="loading">Loading...</string>
+    <string name="error_loading_patients">Error loading patients: %s</string>
+    <string name="patient_updated">Patient updated successfully</string>
+    <string name="consultation_updated">Consultation updated successfully</string>
+    <string name="consultation_deleted">Consultation deleted successfully</string>
+    <string name="patient_archived">Patient archived</string>
+    <string name="pdf_generated">PDF generated successfully</string>
+    <string name="error_generating_pdf">Error generating PDF: %s</string>
+    <string name="error_sharing_pdf">Error sharing: %s</string>
+    <string name="error">Error: %s</string>
+
+    <string name="image_downloaded_title">✅ Image Downloaded</string>
+    <string name="image_downloaded_message">Image of patient %s saved to Gallery</string>
+    <string name="image_downloaded_generic">Image saved to Gallery</string>
+    <string name="download_error_title">❌ Download Error</string>
+    <string name="download_error_message">Could not save image: %s</string>
+    <string name="view_image">View Image</string>
+    <string name="download_image">Download image</string>
+    <string name="save_image">Save</string>
+    <string name="long_press_to_download">Long press image to download</string>
+
+    <!-- ✅ NEW: Tags -->
+    <string name="language_portuguese">Português</string>
+    <string name="tags_detected">🏷️ Tags: %s</string>
+    <string name="tags_tip">💡 Tip: Use #tag to categorize (e.g. #dyspnea #cough)</string>
+    <string name="filter_by_tag">Filter by Tag</string>
+    <string name="all_consultations">All consultations</string>
+    <string name="no_consultations_with_tag">No consultations with tag #%s</string>
+
+    <!-- Additional -->
+    <string name="camera_permission_required">Camera permission required</string>
+    <string name="grant_camera_permission">Grant Camera Permission</string>
+    <string name="take_picture">Take Photo</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="remove_photo">Remove Photo</string>
+    <string name="add_photo">Add</string>
+    <string name="change">Change</string>
+    <string name="remove">Remove</string>
+    <string name="photo_study">Photo Study</string>
+    <string name="photo_study_optional">Photo Study (Optional)</string>
+    <string name="view_full_image">View full image</string>
+    <string name="close">Close</string>
+    <string name="zoom_in">Zoom In</string>
+    <string name="view">View</string>
+    <string name="confirm">Confirm</string>
+    <string name="accept">Accept</string>
+    <string name="continue_action">Continue</string>
+    <string name="finish">Finish</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="image_saved_gallery">Image saved to Gallery</string>
+    <string name="error_saving_image">Error saving image: %s</string>
+
+    <!-- Menu Options -->
+    <string name="view_details">View details</string>
+    <string name="new_consultation">New consultation</string>
+    <string name="archive">Archive</string>
+    <string name="edit_note">Edit note</string>
+    <string name="options">Options</string>
+</resources>

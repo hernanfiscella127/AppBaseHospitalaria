@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- ✅ Cache: fotos temporales de cámara y PDFs generados -->
+    <cache-path name="cache" path="." />
+
+    <!-- ✅ Files: almacenamiento interno para fotos persistentes -->
+    <files-path name="files" path="." />
+
+    <!-- ✅ Directorio específico donde se guardan las fotos de consultas -->
+    <files-path name="imagenes_consultas" path="imagenes_consultas/" />
+
+    <!-- ✅ Mantener compatibilidad con nombre anterior (si lo usabas) -->
+    <cache-path name="my_images" path="." />
+</paths>
